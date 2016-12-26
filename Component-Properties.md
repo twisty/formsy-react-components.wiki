@@ -21,6 +21,7 @@ The following props can be set on the form components:
 - [`layout`](#layout)
 - [`onChange`](#onchange)
 - [`validatePristine`](#validatepristine)
+- [`validateOnSubmit`](#validateonsubmit)
 
 In addition, you can pass any [Formsy.Mixin property](https://github.com/christianalfoni/formsy-react/blob/master/API.md#formsymixin). At the least, components require a [`name`](https://github.com/christianalfoni/formsy-react/blob/master/API.md#name).
 
@@ -66,3 +67,10 @@ If supplied, callback signature is (name, value) where `name` is the name of the
 * Default: `false`
 
 Whether to present validation notices on pristine elements.
+
+### validateOnSubmit
+
+* Type: `React.PropTypes.bool`
+* Default: `false`
+
+When `true`, validation notices are hidden until the user attempts to submit the form.
